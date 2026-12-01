@@ -6,7 +6,7 @@ Density-based clustering algorithms, such as Density-Based Spatial Clustering of
 
 However, DBSCAN relies on a single global neighborhood radius, $\varepsilon$, which can make it challenging to cluster datasets containing regions with different densities. A radius suitable for dense clusters may cause points in sparser regions to be classified as noise. On the other hand, increasing the radius to capture these sparse regions may lead to the merging of nearby dense clusters.
 
-To address this limitation, we introduce **ALEES-DBSCAN (Adaptive Local Elbow Epsilon Selection DBSCAN)**, a density-based clustering approach that adaptively estimates the neighborhood radius during the clustering process.
+To address this limitation, we introduce **ALEES-DBSCAN**, a density-based clustering approach that adaptively estimates the neighborhood radius during the clustering process.
 
 The goal of ALEES-DBSCAN is to provide a more flexible approach to clustering datasets with varying density, while retaining the ability to identify arbitrarily shaped clusters and distinguish noise from clustered points.
 
