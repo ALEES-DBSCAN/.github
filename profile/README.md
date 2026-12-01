@@ -1,4 +1,4 @@
-# ALEES-DBSCAN
+# Adaptive Local Elbow Epsilon Selection DBSCAN
 
 ## Overview
 
